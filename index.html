@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Midterm Lab Work 1</title>
+</head>
+<body>
+  <h1>Bitcoin Price Tracker</h1>
+  <p>Live BTC/USD price powered by CoinGecko</p>
+
+  <div>
+    <h3>Current Price</h3>
+    <p id="current-price">$0.00</p>
+  </div>
+  
+  <div>
+    <h3>Bitcoin Calculator</h3>
+    <input type="text" placeholder="Enter Bitcoin Amount">
+    <h3>Estimated Value: $0.00</h3>
+  </div>
+
+  <button onclick="getBtcPrice()">Refresh Price</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
