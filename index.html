@@ -7,21 +7,25 @@
   <title>Midterm Lab Work 1</title>
 </head>
 <body>
-  <h1>Bitcoin Price Tracker</h1>
-  <p>Live BTC/USD price powered by CoinGecko</p>
+<div class="tracker-card">
+  <header>
+    <h1>Bitcoin Price Tracker</h1>
+    <p class="subtitle">Live BTC/USD price powered by CoinGecko</p>
+  </header>
 
-  <div>
+  <div class="info-box">
     <h3>Current Price</h3>
-    <p id="current-price">$0.00</p>
-  </div>
-  
-  <div>
-    <h3>Bitcoin Calculator</h3>
-    <input type="text" placeholder="Enter Bitcoin Amount">
-    <h3>Estimated Value: $0.00</h3>
+    <p id="current-price" class="price">$0.00</p>
   </div>
 
-  <button onclick="getBtcPrice()">Refresh Price</button>
+  <div class="info-box">
+    <h3>Bitcoin Calculator</h3>
+    <input type="number" id="btc-input" placeholder="Enter Bitcoin Amount" oninput="calculateValue()" min="0" step="any">
+    <h3 class="estimated-value">Estimated Value: <span id="estimated-total">$0.00</span></h3>
+  </div>
+
+  <button id="refresh-btn" onclick="getBtcPrice()">Refresh Price</button>
+</div>
 
   <script src="script.js"></script>
 </body>
