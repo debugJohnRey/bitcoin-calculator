@@ -20,11 +20,11 @@
 
   <div class="info-box">
     <h3>Bitcoin Calculator</h3>
-    <input type="number" id="btc-input" placeholder="Enter Bitcoin Amount" oninput="calculateValue()" min="0" step="any">
-    <h3 class="estimated-value">Estimated Value: <span id="estimated-total">$0.00</span></h3>
+    <input type="number" id="btc-input" placeholder="Enter Bitcoin Amount" oninput="calculateBtcValue()" min="0" step="any">
+    <h3 class="estimated-value">Estimated Value: <span id="estimated-total">$0</span></h3>
   </div>
 
-  <button id="refresh-btn" onclick="getBtcPrice()">Refresh Price</button>
+  <button id="refresh-btn" onclick="refreshPrice()">Refresh Price</button>
 </div>
 
   <script src="script.js"></script>

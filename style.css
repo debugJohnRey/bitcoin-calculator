@@ -25,7 +25,6 @@ body {
   padding: 20px;
 }
 
-/* Main Card Container */
 .tracker-card {
   background: var(--card-bg);
   padding: 40px 30px;
@@ -36,7 +35,6 @@ body {
   text-align: center;
 }
 
-/* Typography */
 h1 {
   font-size: 1.5rem;
   color: var(--primary-blue);
@@ -49,7 +47,6 @@ h1 {
   margin-bottom: 30px;
 }
 
-/* Section Boxes */
 .info-box {
   background: #f8fafc;
   border: 1px solid var(--border-color);
@@ -71,14 +68,12 @@ h1 {
   margin-bottom: 10px;
 }
 
-/* Price Display */
 .price {
   font-size: 2.25rem;
   font-weight: bold;
   color: var(--text-main);
 }
 
-/* Form Elements */
 input {
   width: 100%;
   padding: 14px 16px;
@@ -105,7 +100,6 @@ input:focus {
   letter-spacing: normal !important;
 }
 
-/* Button */
 button {
   width: 100%;
   background-color: var(--primary-blue);
